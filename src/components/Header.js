@@ -32,7 +32,7 @@ export default function Header() {
           : "bg-white text-black border-black"
       }`}
     >
-      <h1 className="text-[50px] font-bold m-4">My Store</h1>
+      <h1 className="text-[50px] font-bold m-4">My Store.</h1>
       <button
         className={`border-2 px-4 py-2 rounded  ${
           theme === "dark"
